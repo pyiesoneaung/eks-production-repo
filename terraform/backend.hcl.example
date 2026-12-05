@@ -1,0 +1,10 @@
+# Example S3 backend configuration for terraform/main.tf.
+# Copy this to a local file (e.g. backend.hcl), replace the placeholders
+# with your real values, and pass it at init time:
+#   terraform init -backend-config=backend.hcl
+# Do not commit the filled-in file.
+bucket         = "<your-terraform-state-bucket>"
+key            = "<your-project>/terraform.tfstate"
+region         = "<your-aws-region>"
+dynamodb_table = "<your-terraform-lock-table>"
+encrypt        = true
